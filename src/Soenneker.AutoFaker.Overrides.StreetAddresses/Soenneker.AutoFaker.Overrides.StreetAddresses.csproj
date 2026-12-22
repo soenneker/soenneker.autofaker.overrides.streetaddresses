@@ -46,7 +46,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1063" />
-        <PackageReference Include="Soenneker.Utils.Dtos.StreetAddress" Version="11.0.1324" />
+        <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1069" />
+        <PackageReference Include="Soenneker.Utils.Dtos.StreetAddress" Version="11.0.1325" />
     </ItemGroup>
 </Project>
